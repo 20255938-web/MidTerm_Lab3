@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Gaming Adventure</title>
+    <style type="text/css">
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        #container{
+            width:1000px;
+            margin:auto;
+        }
+        #container #header{
+            height: 250px; /* increased height to fit tagline */
+            background-color: gainsboro;
+            text-align: center;
+            position: relative;
+        }
+        #container #header img{
+            width: 1000px;
+            height: 200px;
+        }
+
+        #tagline {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-top: 5px;
+        }
+
+        #container #body-content{
+            height: 500px;
+        }
+
+        #container #menu{
+            height: 50px;
+            background-color: gainsboro;
+            text-align: center;
+        }
+
+        #container #menu ul li{
+            list-style-type: none;
+            display: inline;
+            font-size: 15pt;
+        }
+        #container #menu ul li a{
+            text-decoration:none;
+        }
+
+        #container #body-content #left-body-content{
+            background-color: rgb(198, 199, 199);
+            height: 650px;
+            width:180px;
+            float: left;
+        }
+        #container #body-content #left-body-content ul li{
+            list-style-type: none;
+            font-size: 16pt;
+            padding:15px;
+        }
+
+        #container #body-content #center-body-content{
+            background-color: rgb(226, 226, 226);
+            height: 650px;
+            width:820px;
+            float: left;
+        }
+
+    </style>
+</head>
+<body>
+    <div id = "container">
+        <div id = "header">
+            <img src="https://www.e-architect.com/wp-content/uploads/2024/02/playstation-neon-sign-gaming-room-decor-i080224-d.jpg" alt="Banner">
+            <div id="tagline">Your ultimate journey into gaming adventures!</div>
+        </div>
+
+        <div id = "body-content">
+            <div id = "left-body-content">
+                <ul>
+                    <li>
+                        <a href = "home.html">Home</a>
+                    </li>
+                    <li>
+                        <a href = "aboutme.html">AboutMe</a>
+                    </li>
+                    <li>
+                        <a href = "contactme.html">ContactMe</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div id = "center-body-content">
+                <div class="game-section">
+                    <h2>The Witcher 3: Wild Hunt</h2>
+                    <img src="https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg" alt="The Witcher 3" class="game-cover">
+                    <h3><p>An epic open-world RPG with deep storytelling, rich characters, and unforgettable quests.</p></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
